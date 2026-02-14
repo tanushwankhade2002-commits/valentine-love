@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine’s Day Utkarsha ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins&family=Dancing+Script&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+padding:0;
+overflow:hidden;
+font-family:'Poppins',sans-serif;
+background:#140014;
+}
+
+/* Common slide style */
+.slide{
+display:none;
+position:absolute;
+height:100vh;
+width:100%;
+padding:40px;
+box-sizing:border-box;
+color:white;
+text-align:center;
+overflow-y:auto;
+animation:fade 1.2s ease-in-out;
+}
+
+/* Glass overlay for readability */
+.slide::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.45);
+z-index:0;
+}
+
+.slide > *{
+position:relative;
+z-index:1;
+}
+
+.active{display:block;}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+/* Romantic Backgrounds For Each Page */
+
+.slide:nth-child(2){
+background:linear-gradient(135deg,#ff9a9e,#fecfef);
+}
+
+.slide:nth-child(3){
+background:linear-gradient(135deg,#fbc2eb,#a6c1ee);
+}
+
+.slide:nth-child(4){
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+}
+
+.slide:nth-child(5){
+background:linear-gradient(135deg,#ff9966,#ff5e62);
+}
+
+.slide:nth-child(6){
+background:linear-gradient(135deg,#ee0979,#ff6a00);
+}
+
+.slide:nth-child(7){
+background:linear-gradient(135deg,#2193b0,#6dd5ed);
+}
+
+.slide:nth-child(8){
+background:linear-gradient(135deg,#c31432,#240b36);
+}
+
+.slide:nth-child(9){
+background:linear-gradient(135deg,#8e2de2,#4a00e0);
+}
+
+/* Images */
+img{
+max-width:300px;
+border-radius:20px;
+margin:20px;
+box-shadow:0 10px 40px rgba(255,105,180,0.7);
+transition:transform 0.4s ease;
+}
+
+img:hover{
+transform:scale(1.05);
+}
+
+/* Headings */
+h1{
+font-family:'Pacifico',cursive;
+font-size:38px;
+color:#fff0f5;
+text-shadow:0 0 20px rgba(255,255,255,0.8);
+}
+
+h2,h3{
+font-family:'Dancing Script',cursive;
+font-size:26px;
+color:#ffe4ec;
+}
+
+p{
+font-size:17px;
+line-height:1.6;
+color:#ffffff;
+text-shadow:0 0 6px rgba(0,0,0,0.6);
+}
+
+/* Buttons */
+button{
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#ff4e8b,#ff6fa5);
+color:white;
+font-weight:bold;
+cursor:pointer;
+margin-top:15px;
+box-shadow:0 5px 20px rgba(255,105,180,0.6);
+transition:all 0.3s ease;
+}
+
+button:hover{
+transform:scale(1.1);
+background:linear-gradient(45deg,#ff6fa5,#ff4e8b);
+}
+
+/* Input */
+input{
+padding:10px 15px;
+border-radius:20px;
+border:none;
+text-align:center;
+margin-top:10px;
+background:rgba(255,255,255,0.25);
+color:white;
+font-weight:bold;
+outline:none;
+}
+
+input::placeholder{
+color:#ffe4ec;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+let currentSlide = 0;
+let slides;
+let audios;
+let firstInteraction = false;
+
+window.onload = function(){
+    slides = document.querySelectorAll('.slide');
+    audios = document.querySelectorAll("audio");
+    slides[0].classList.add('active');
+
+    // Try autoplay
+    playMusic(0);
+
+    // If autoplay blocked, start on first click
+    document.body.addEventListener("click", function () {
+        if (!firstInteraction) {
+            audios[0].play().catch(()=>{});
+            firstInteraction = true;
+        }
+    });
+}
+
+function checkAnswer(ans){
+    let val = document.getElementById("ans"+currentSlide).value.toUpperCase();
+    if(val === ans){
+        slides[currentSlide].classList.remove("active");
+        currentSlide++;
+        slides[currentSlide].classList.add("active");
+        playMusic(currentSlide);
+    }else{
+        alert("Wrong answer meri jaan 👀 Try again 💋");
+    }
+}
+
+function playMusic(i){
+    audios.forEach(a => {
+        a.pause();
+        a.currentTime = 0;
+    });
+    if(audios[i]){
+        audios[i].play().catch(()=>{});
+    }
+}
+</script>
+
+<!-- COVER -->
+<div class="slide active" style="background:linear-gradient(45deg,#ff4e8b,#ff99ac);font-family:'Pacifico';">
+<h1>Happy Happy Valentine’s Day My Rasmalai Utkarsha ❤️</h1>
+<h2>From Your One and Only Jigar Ka Tukda – Tanush 🫶</h2>
+
+<p>
+My dearest Utkarsha… meri rasmalai… meri cutuuu baby… ❤️  
+Today is not just Valentine’s Day, today is a celebration of US.  
+The way we started… the way we grew… the way we still choose each other every single day 🫂  
+So I decided to make something different, something playful, something romantic — just like us.  
+Each page will unlock only when you answer correctly 👀  
+Because love bhi thoda sa effort maangta hai na baby 💋  
+Har question ke peeche ek memory hai… ek emotion hai… ek moment hai jo sirf humara hai.  
+So take your time, smile, blush, and answer properly.  
+I hope your heart beats a little faster with every slide ❤️  
+
+Ready meri jaan? Let’s begin our love story once again…  
+
+</p>
+
+<h3>Q1 – This is the festival we met for the very first time in real</h3>
+<input type="text" id="ans0">
+<br>
+<button onclick="checkAnswer('CHRISTMAS')">Submit</button>
+<p>This was the easiest as it was the first quiz… All the best meri cutie for the next rounds 💋💋</p>
+<audio src="music0.mp3" loop></audio>
+</div>
+
+<!-- PAGE 1 -->
+<div class="slide" style="background:linear-gradient(45deg,#ff758c,#ff7eb3);font-family:'Dancing Script';">
+<img src="img1.jpg">
+<p>
+As the quiz says… this was CHRISTMAS — the day we met in real for the very first time ❤️  
+The most beautiful part of our story is that we started dating without even meeting each other physically.  
+Two souls connected first… faces met later 🫂  
+After two months of calls, chats, laughs, emotional talks — finally that day arrived.  
+I still remember clearly… you were coming downstairs… fully ready… lipstick laga ke… looking so so pretty 👀  
+And in my mind I was like — arre yeh toh mast ladki hai bhai 😍  
+We met… half hug hi hua tha… but that small moment carried so much comfort.  
+There was nervousness… but more than that there was warmth.  
+It felt right. It felt safe. It felt like home.  
+And from that moment onwards, in the city of dreams… I found my Dreamgirl.  
+That day was not just a meeting… it was the beginning of something magical that still continues ❤️  
+</p>
+
+<h3>Q2 – This is your fav food item name and the same name describes your nature</h3>
+<input type="text" id="ans1">
+<br>
+<button onclick="checkAnswer('CHULBULE')">Submit</button>
+<audio src="music1.mp3" loop></audio>
+</div>
+
+<!-- PAGE 2 -->
+<div class="slide" style="background:linear-gradient(45deg,#ff9966,#ff5e62);">
+<img src="img2.jpg">
+<p>
+Meri chulbuli ladki ❤️ this is the cutest picture of us for me.  
+That day was completely unplanned… and maybe that’s why it became so special.  
+You were busy in your training… I was running around searching flats.  
+Still, somehow we managed to meet at Ram Mandir station.  
+I waited for you… and when madam finally came out after her meeting… that smile 🥹  
+We went to McDonald’s… sat there talking non-stop.  
+I think almost one and a half hour just flew away like nothing.  
+That was the day we became truly comfortable with each other.  
+No awkwardness. No hesitation. Just us.  
+Not only for me, I’m sure even for you that day gave a deep satisfaction that we did the right thing.  
+From that moment… our rollercoaster officially began.  
+Ups, downs, laughs, fights — but always together ❤️  
+</p>
+
+<h3>Q3 – Tell me baby jii the very first company on which we both were plotted?</h3>
+<input type="text" id="ans2">
+<br>
+<button onclick="checkAnswer('OLIVE')">Submit</button>
+<audio src="music2.mp3" loop></audio>
+</div>
+
+<!-- PAGE 3 -->
+<div class="slide" style="background:linear-gradient(45deg,#ee0979,#ff6a00);">
+<img src="img3.jpg">
+<p>
+Our first Valentine together ❤️  
+I still remember you were not feeling well that day… yet you came just for me.  
+That effort meant everything to me.  
+Baby, your every small or big effort never goes unnoticed.  
+I always appreciate it… and I always will 🫂  
+Remember Pa Pa Ya? Top Asian restaurant 🌝  
+100 rs ka bottle water 😂 and baos that we enjoyed together.  
+And yes… mujhe mere Amravati ke paani ka taste bhi mila tha 🌝  
+This picture is one of the cutest pictures of us.  
+It holds care, effort, and pure love.  
+Another memory that sits very close to my heart ❤️  
+And I just want you to always keep making these little efforts for us… because I love it so much 🫂  
+</p>
+
+<h3>Q4 – Baby this is my fav sweetdish in terms of cakes?</h3>
+<input type="text" id="ans3">
+<br>
+<button onclick="checkAnswer('CHOCOLATETRUFFLE')">Submit</button>
+<audio src="music3.mp3" loop></audio>
+</div>
+
+<!-- PAGE 4 -->
+<div class="slide" style="background:linear-gradient(45deg,#2193b0,#6dd5ed);">
+<img src="img4.jpg">
+<p>
+Our first out-of-station trip together… and that too in a flight ✈️  
+Honestly, very few couples get such chances… free travel and full time together.  
+From Mumbai airport till coming back… we were together every single moment.  
+This trip is special because this is when we grew closer naturally.  
+We never rushed anything.  
+Everything happened at its own perfect pace.  
+That night was extra special… because for the first time you were so close to my home… in my area… Nagpur ❤️  
+I got to host you.  
+Chicken, mande… my favorite food… and I think you liked it too 🌝  
+You were my guest… and I genuinely tried to take care of you properly.  
+And the biggest thing — your mumma trusted me completely to take care of you.  
+That trust means everything to me ❤️  
+</p>
+
+<h3>Q5 – This is the very first name by which mei apko bulata tha?</h3>
+<input type="text" id="ans4">
+<br>
+<button onclick="checkAnswer('KAJUKATLI')">Submit</button>
+<audio src="music4.mp3" loop></audio>
+</div>
+
+<!-- PAGE 5 (LOVE CONFESSION PAGE) -->
+<div class="slide" style="background:linear-gradient(45deg,#c31432,#240b36);font-family:'Dancing Script';">
+<img src="img5.jpg">
+<p>
+Utkarsha… from the day we met, you slowly turned my slow, careless life into a life that actually feels alive. Before you, I never even had fixed timings for simple things — my bathing time was random, my haircuts were delayed, my clothes were whatever I picked, my eating habits were messy, and I barely cared about my health. But with so much love and patience, you started fixing everything, step by step. Sometimes we fight about these things, and I know I can be stubborn… but baby, deep down I truly understand that you say all this only for my betterment. I promise you, I will keep improving and listening to you more and more. Our arguments are never because I don’t value what you say — they just happen, but my intention is never to ignore you. Sacchi mein, I appreciate everything you do for me. 🫂♥️
+Talking about you… you are genuinely the sweetest person I have ever met. Praising someone is easy, but you truly have the purest heart. You are not someone who hides things in her heart or talks behind people’s backs. Whatever is in your heart comes straight to your lips — honest, clear, and real. And that’s what I admire the most about you. You have never hidden anything from me. You tell me everything openly, and that honesty gives me so much peace and security. I have never felt insecure with you, Utuu… because I know your heart is transparent and true. 🫂💋♥️
+And my baby… you are the cutest soul ever. Your tiny hands, your small nose, your soft hands, your soft cheeks — everything about you is just so precious. You are like the sweetest little baby, ekdum goad lekru, and I love keeping you that way — protected, loved, and cherished. 🫂💋♥️
+I truly wish that in life, you never have to adjust or compromise for things you deserve. I want you to have everything your heart desires. And I promise, I will work hard so that we reach that point in life where I can give you the world. You are my biggest support system, the one who always stands by my side, my favorite woman, my strength, my peace.
+I love you, meri queen. ♥️🫂 You are honestly the most beautiful person to me — more than anyone else in this world. And I mean that with all my heart. 💋♥️  
+</p>
+
+<h3>Q6 – Our first kiss happened on which day? (dd-mm-yyyy)</h3>
+<input type="text" id="ans5">
+<br>
+<button onclick="checkAnswer('31-03-2025')">Submit</button>
+<audio src="music5.mp3" loop></audio>
+</div>
+
+<!-- PAGE 6 -->
+<div class="slide" style="background:linear-gradient(45deg,#ff512f,#dd2476);">
+<img src="img6.jpg">
+<p>
+12th April — the day my special woman was born ❤️  
+Your first birthday with me… and I wanted it to be memorable.  
+Subha subha pastry leke office ke bahar wait karna 🌝  
+Cake cutting… wishing you with full excitement.  
+Then going home for preparation.  
+Honestly, maybe I couldn’t do everything perfectly because of time issues…  
+But whatever I did, I did it with pure love 🥺  
+Evening mein when you came wearing that frock… looking like a princess 🫂  
+Cake cutting, sandwich, cuddles…  
+And just being together.  
+That day remains one of the most special days of 2024 for me.  
+Happiest birthday once again cutuuu jiii 💋  
+</p>
+
+<h3>Q7 – Naughty question 👀 tell me my most favourite part of your body?</h3>
+<input type="text" id="ans6">
+<br>
+<button onclick="checkAnswer('FACE')">Submit</button>
+<audio src="music6.mp3" loop></audio>
+</div>
+
+<!-- FINAL PAGE -->
+<div class="slide" style="background:linear-gradient(45deg,#8e2de2,#4a00e0);font-family:'Pacifico';">
+<img src="img7.jpg">
+<p>
+Hehehe… I know you might have guessed something else first 👀🌝  
+But honestly baby… every part of you is my favourite.  
+This is our latest picture after almost 6 months of not meeting.  
+That feeling… I cannot express in words.  
+We finally got proper time… proper space… and we enjoyed every second.  
+Arguments happen… distance happens… struggles happen.  
+But no matter what — we always come back to each other.  
+That’s what makes us strong.  
+Distance is hard… but our bond is stronger.  
+May this distance reduce soon and may we stay side by side forever.  
+Happy Valentine’s Day meri rasmalai ❤️  
+You will always be mine…  
+Forever yours,  
+Jigar Ka Tukda – Tanush 💋  
+</p>
+<audio src="music7.mp3" loop></audio>
+</div>
+
+</body>
+</html>
